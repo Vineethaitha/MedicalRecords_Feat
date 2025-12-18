@@ -28,11 +28,19 @@ class RecordCardCell: UICollectionViewCell {
         imageViewThumb.clipsToBounds = true
     }
 
-    func configure(with folder: RecordFolder) {
+    func configure(with folder: RecordFolder, fileCount: Int) {
         titleLabel.text = folder.name
-        subtitleLabel.text = ""
+
+        subtitleLabel.text = (fileCount == 0) ? "No files" : "\(fileCount) files"
+
         imageViewThumb.image = folder.icon
+        containerView.backgroundColor = folder.color
     }
+
+
+
+
+
 
 }
 

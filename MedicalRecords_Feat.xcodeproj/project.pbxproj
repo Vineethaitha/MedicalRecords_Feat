@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B07C1B222EEE940800FBBBBE /* FSCalendar in Frameworks */ = {isa = PBXBuildFile; productRef = B07C1B212EEE940800FBBBBE /* FSCalendar */; };
+		B07C1B302EEF6FC400FBBBBE /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = B07C1B2F2EEF6FC400FBBBBE /* Lottie */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		B07C1ADF2EEC3C3A00FBBBBE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +70,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B07C1B222EEE940800FBBBBE /* FSCalendar in Frameworks */,
+				B07C1B302EEF6FC400FBBBBE /* Lottie in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +132,8 @@
 			);
 			name = MedicalRecords_Feat;
 			packageProductDependencies = (
+				B07C1B212EEE940800FBBBBE /* FSCalendar */,
+				B07C1B2F2EEF6FC400FBBBBE /* Lottie */,
 			);
 			productName = MedicalRecords_Feat;
 			productReference = B07C1AC82EEC3C3800FBBBBE /* MedicalRecords_Feat.app */;
@@ -208,6 +217,10 @@
 			);
 			mainGroup = B07C1ABF2EEC3C3800FBBBBE;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B07C1B202EEE940800FBBBBE /* XCRemoteSwiftPackageReference "FSCalendar" */,
+				B07C1B2E2EEF6FC400FBBBBE /* XCRemoteSwiftPackageReference "lottie-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B07C1AC92EEC3C3800FBBBBE /* Products */;
 			projectDirPath = "";
@@ -591,6 +604,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B07C1B202EEE940800FBBBBE /* XCRemoteSwiftPackageReference "FSCalendar" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/WenchaoD/FSCalendar";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.8.4;
+			};
+		};
+		B07C1B2E2EEF6FC400FBBBBE /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.5.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B07C1B212EEE940800FBBBBE /* FSCalendar */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B07C1B202EEE940800FBBBBE /* XCRemoteSwiftPackageReference "FSCalendar" */;
+			productName = FSCalendar;
+		};
+		B07C1B2F2EEF6FC400FBBBBE /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B07C1B2E2EEF6FC400FBBBBE /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B07C1AC02EEC3C3800FBBBBE /* Project object */;
 }
